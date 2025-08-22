@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TheLivingRemain_TrueGear", "TheLivingRemain_TrueGear\TheLivingRemain_TrueGear.csproj", "{7A7B2274-ACF0-4A7E-A613-F34D2A46AFB9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7A7B2274-ACF0-4A7E-A613-F34D2A46AFB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A7B2274-ACF0-4A7E-A613-F34D2A46AFB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A7B2274-ACF0-4A7E-A613-F34D2A46AFB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A7B2274-ACF0-4A7E-A613-F34D2A46AFB9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C604BD29-C455-4826-B087-9670BFD6CBEB}
+	EndGlobalSection
+EndGlobal
